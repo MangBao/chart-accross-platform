@@ -1,0 +1,10 @@
+^C:\DEVSPACE\RESEARCH\CHART-ACROSS-PLATFORM\BUILD\CMAKEFILES\35F371D8CA27F49DB754C8FCE8CB9157\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/DevSpace/Research/chart-across-platform -BC:/DevSpace/Research/chart-across-platform/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/DevSpace/Research/chart-across-platform/build/ChartLibrary.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

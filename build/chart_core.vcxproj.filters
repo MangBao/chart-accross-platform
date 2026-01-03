@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\DevSpace\Research\chart-across-platform\core\indicators\ma.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\DevSpace\Research\chart-across-platform\core\indicators\macd.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\DevSpace\Research\chart-across-platform\core\indicators\rsi.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\DevSpace\Research\chart-across-platform\core\indicators\kdj.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\DevSpace\Research\chart-across-platform\core\indicators\bollinger.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\DevSpace\Research\chart-across-platform\core\indicators\dmi.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\DevSpace\Research\chart-across-platform\core\indicators\obv.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\DevSpace\Research\chart-across-platform\core\indicators\cci.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\DevSpace\Research\chart-across-platform\core\indicators\atr.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\DevSpace\Research\chart-across-platform\core\indicators\williamsr.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\DevSpace\Research\chart-across-platform\core\indicators\roc.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\DevSpace\Research\chart-across-platform\core\indicators\mfi.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\DevSpace\Research\chart-across-platform\core\indicators\sar.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\DevSpace\Research\chart-across-platform\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{ED848D0B-7B79-3C22-99F8-681BD27A1DD4}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

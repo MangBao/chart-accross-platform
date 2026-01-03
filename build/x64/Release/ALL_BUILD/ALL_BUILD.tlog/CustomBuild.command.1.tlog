@@ -1,0 +1,10 @@
+^C:\DEVSPACE\RESEARCH\CHART-ACROSS-PLATFORM\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/DevSpace/Research/chart-across-platform -BC:/DevSpace/Research/chart-across-platform/build --check-stamp-file C:/DevSpace/Research/chart-across-platform/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

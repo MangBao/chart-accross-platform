@@ -1,0 +1,5 @@
+C:/DevSpace/Research/chart-across-platform/build/CMakeFiles/chart_core.dir
+C:/DevSpace/Research/chart-across-platform/build/CMakeFiles/chart_tests.dir
+C:/DevSpace/Research/chart-across-platform/build/CMakeFiles/RUN_TESTS.dir
+C:/DevSpace/Research/chart-across-platform/build/CMakeFiles/ALL_BUILD.dir
+C:/DevSpace/Research/chart-across-platform/build/CMakeFiles/ZERO_CHECK.dir
