@@ -1,0 +1,43 @@
+# Source files (keep src/ for TypeScript imports)
+# src/ ✅ Keep - needed for direct TypeScript imports
+examples/
+docs/
+tests/
+__tests__/
+
+# Config files
+tsconfig.json
+jest.config.js
+.eslintrc.json
+.prettierrc
+.eslintrc.js
+
+# Version control
+.git
+.gitignore
+.github
+
+# CI/CD
+.github/
+.gitlab-ci.yml
+.circleci/
+
+# Development
+node_modules/
+*.log
+.DS_Store
+.env
+.env.local
+Thumbs.db
+
+# Build artifacts (keep these!)
+# lib/ ❌ DO NOT ignore - this is the compiled output!
+
+# Native source files (keep these for building)
+# android/ ✅ Keep
+# ios/ ✅ Keep
+# src/jsi_bindings.cpp ✅ Keep (for native builds)
+
+# C++ source files (keep for native builds)
+# core/ ✅ Keep (if needed for native builds)
+

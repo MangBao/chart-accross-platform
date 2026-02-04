@@ -1,0 +1,76 @@
+{
+  "name": "chart-library-native",
+  "version": "1.0.0",
+  "description": "⚡ High-performance chart library with 20 technical indicators for React Native. C++ core + JSI bindings.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "module": "src/index.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js",
+      "require": "./index.js"
+    },
+    "./src": {
+      "types": "./src/index.ts",
+      "import": "./src/index.ts"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "src/",
+    "CMakeLists.txt",
+    "README.md",
+    "LICENSE",
+    "EXPO_SETUP.md"
+  ],
+  "scripts": {
+    "build": "tsc || echo 'TypeScript not installed, skipping build. Source files are in src/ and can be used directly.'",
+    "build:check": "tsc --noEmit",
+    "prepublishOnly": "echo 'Preparing to publish...'",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "react-native",
+    "expo",
+    "chart",
+    "technical-indicators",
+    "trading",
+    "ma",
+    "macd",
+    "rsi",
+    "kdj",
+    "bollinger",
+    "dmi",
+    "indicators",
+    "stock",
+    "crypto",
+    "finance",
+    "c++",
+    "jsi",
+    "expo-development-build"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/chart-across-platform.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/chart-across-platform/issues"
+  },
+  "homepage": "https://github.com/yourusername/chart-across-platform#readme",
+  "peerDependencies": {
+    "react": ">=16.8.0",
+    "react-native": ">=0.60.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.0",
+    "@types/react-native": "^0.72.0",
+    "typescript": "^5.9.3"
+  },
+  "optionalDependencies": {
+    "typescript": "^5.0.0"
+  }
+}

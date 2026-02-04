@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\DevSpace\Research\chart-across-platform\build\CMakeFiles\35f371d8ca27f49db754c8fce8cb9157\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{0D01C20D-D7B1-3D08-BB65-123022799092}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
